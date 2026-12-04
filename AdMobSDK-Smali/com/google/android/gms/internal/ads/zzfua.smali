@@ -1,0 +1,4 @@
+###### Class com.google.android.gms.internal.ads.zzfua (com.google.android.gms.internal.ads.zzfua)
+.class Lcom/google/android/gms/internal/ads/zzfua;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-ads@@22.2.0"

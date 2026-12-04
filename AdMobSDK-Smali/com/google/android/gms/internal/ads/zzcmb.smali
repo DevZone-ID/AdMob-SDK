@@ -1,0 +1,30 @@
+###### Class com.google.android.gms.internal.ads.zzcmb (com.google.android.gms.internal.ads.zzcmb)
+.class final Lcom/google/android/gms/internal/ads/zzcmb;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-ads@@22.2.0"
+
+
+# static fields
+.field private static final zza:Lcom/google/android/gms/internal/ads/zzcmc;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .registers 1
+
+    new-instance v0, Lcom/google/android/gms/internal/ads/zzcmc;
+
+    invoke-direct {v0}, Lcom/google/android/gms/internal/ads/zzcmc;-><init>()V
+
+    sput-object v0, Lcom/google/android/gms/internal/ads/zzcmb;->zza:Lcom/google/android/gms/internal/ads/zzcmc;
+
+    return-void
+.end method
+
+.method static bridge synthetic zza()Lcom/google/android/gms/internal/ads/zzcmc;
+    .registers 1
+
+    sget-object v0, Lcom/google/android/gms/internal/ads/zzcmb;->zza:Lcom/google/android/gms/internal/ads/zzcmc;
+
+    return-object v0
+.end method

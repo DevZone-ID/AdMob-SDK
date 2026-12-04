@@ -1,0 +1,450 @@
+###### Class com.google.android.gms.internal.ads.zzajl (com.google.android.gms.internal.ads.zzajl)
+.class final Lcom/google/android/gms/internal/ads/zzajl;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-ads@@22.2.0"
+
+
+# instance fields
+.field private final zza:Lcom/google/android/gms/internal/ads/zzfl;
+
+.field private final zzb:Lcom/google/android/gms/internal/ads/zzfd;
+
+.field private zzc:Z
+
+.field private zzd:Z
+
+.field private zze:Z
+
+.field private zzf:J
+
+.field private zzg:J
+
+.field private zzh:J
+
+
+# direct methods
+.method constructor <init>(I)V
+    .registers 4
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance p1, Lcom/google/android/gms/internal/ads/zzfl;
+
+    const-wide/16 v0, 0x0
+
+    invoke-direct {p1, v0, v1}, Lcom/google/android/gms/internal/ads/zzfl;-><init>(J)V
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/zzajl;->zza:Lcom/google/android/gms/internal/ads/zzfl;
+
+    const-wide v0, -0x7fffffffffffffffL    # -4.9E-324
+
+    iput-wide v0, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzf:J
+
+    iput-wide v0, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzg:J
+
+    iput-wide v0, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzh:J
+
+    .line 2
+    new-instance p1, Lcom/google/android/gms/internal/ads/zzfd;
+
+    invoke-direct {p1}, Lcom/google/android/gms/internal/ads/zzfd;-><init>()V
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzb:Lcom/google/android/gms/internal/ads/zzfd;
+
+    return-void
+.end method
+
+.method private final zze(Lcom/google/android/gms/internal/ads/zzaap;)I
+    .registers 5
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzb:Lcom/google/android/gms/internal/ads/zzfd;
+
+    sget-object v1, Lcom/google/android/gms/internal/ads/zzfn;->zzf:[B
+
+    .line 2
+    array-length v2, v1
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v1, v2}, Lcom/google/android/gms/internal/ads/zzfd;->zzD([BI)V
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzc:Z
+
+    .line 3
+    invoke-interface {p1}, Lcom/google/android/gms/internal/ads/zzaap;->zzj()V
+
+    return v2
+.end method
+
+
+# virtual methods
+.method public final zza(Lcom/google/android/gms/internal/ads/zzaap;Lcom/google/android/gms/internal/ads/zzabk;I)I
+    .registers 16
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/io/IOException;
+        }
+    .end annotation
+
+    const/4 v0, 0x0
+
+    if-gtz p3, :cond_7
+
+    .line 1
+    invoke-direct {p0, p1}, Lcom/google/android/gms/internal/ads/zzajl;->zze(Lcom/google/android/gms/internal/ads/zzaap;)I
+
+    return v0
+
+    :cond_7
+    iget-boolean v1, p0, Lcom/google/android/gms/internal/ads/zzajl;->zze:Z
+
+    const/16 v2, 0x47
+
+    const-wide/32 v3, 0x1b8a0
+
+    const/4 v5, 0x1
+
+    const-wide v6, -0x7fffffffffffffffL    # -4.9E-324
+
+    if-nez v1, :cond_7c
+
+    invoke-interface {p1}, Lcom/google/android/gms/internal/ads/zzaap;->zzd()J
+
+    move-result-wide v8
+
+    .line 2
+    invoke-static {v3, v4, v8, v9}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v3
+
+    long-to-int v1, v3
+
+    int-to-long v3, v1
+
+    sub-long/2addr v8, v3
+
+    invoke-interface {p1}, Lcom/google/android/gms/internal/ads/zzaap;->zzf()J
+
+    move-result-wide v3
+
+    cmp-long v10, v3, v8
+
+    if-eqz v10, :cond_2c
+
+    iput-wide v8, p2, Lcom/google/android/gms/internal/ads/zzabk;->zza:J
+
+    return v5
+
+    :cond_2c
+    iget-object p2, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzb:Lcom/google/android/gms/internal/ads/zzfd;
+
+    .line 3
+    invoke-virtual {p2, v1}, Lcom/google/android/gms/internal/ads/zzfd;->zzC(I)V
+
+    .line 4
+    invoke-interface {p1}, Lcom/google/android/gms/internal/ads/zzaap;->zzj()V
+
+    iget-object p2, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzb:Lcom/google/android/gms/internal/ads/zzfd;
+
+    invoke-virtual {p2}, Lcom/google/android/gms/internal/ads/zzfd;->zzH()[B
+
+    move-result-object p2
+
+    check-cast p1, Lcom/google/android/gms/internal/ads/zzaae;
+
+    .line 5
+    invoke-virtual {p1, p2, v0, v1, v0}, Lcom/google/android/gms/internal/ads/zzaae;->zzm([BIIZ)Z
+
+    iget-object p1, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzb:Lcom/google/android/gms/internal/ads/zzfd;
+
+    invoke-virtual {p1}, Lcom/google/android/gms/internal/ads/zzfd;->zzc()I
+
+    move-result p2
+
+    invoke-virtual {p1}, Lcom/google/android/gms/internal/ads/zzfd;->zzd()I
+
+    move-result v1
+
+    add-int/lit16 v3, v1, -0xbc
+
+    :goto_4b
+    if-lt v3, p2, :cond_77
+
+    invoke-virtual {p1}, Lcom/google/android/gms/internal/ads/zzfd;->zzH()[B
+
+    move-result-object v4
+
+    const/4 v8, -0x4
+
+    const/4 v9, 0x0
+
+    :goto_53
+    const/4 v10, 0x4
+
+    if-gt v8, v10, :cond_74
+
+    mul-int/lit16 v10, v8, 0xbc
+
+    add-int/2addr v10, v3
+
+    if-lt v10, p2, :cond_70
+
+    if-ge v10, v1, :cond_70
+
+    .line 6
+    aget-byte v10, v4, v10
+
+    if-eq v10, v2, :cond_62
+
+    goto :goto_70
+
+    :cond_62
+    add-int/2addr v9, v5
+
+    const/4 v10, 0x5
+
+    if-ne v9, v10, :cond_71
+
+    .line 7
+    invoke-static {p1, v3, p3}, Lcom/google/android/gms/internal/ads/zzajv;->zzb(Lcom/google/android/gms/internal/ads/zzfd;II)J
+
+    move-result-wide v8
+
+    cmp-long v4, v8, v6
+
+    if-eqz v4, :cond_74
+
+    move-wide v6, v8
+
+    goto :goto_77
+
+    :cond_70
+    :goto_70
+    const/4 v9, 0x0
+
+    :cond_71
+    add-int/lit8 v8, v8, 0x1
+
+    goto :goto_53
+
+    :cond_74
+    add-int/lit8 v3, v3, -0x1
+
+    goto :goto_4b
+
+    :cond_77
+    :goto_77
+    iput-wide v6, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzg:J
+
+    iput-boolean v5, p0, Lcom/google/android/gms/internal/ads/zzajl;->zze:Z
+
+    return v0
+
+    :cond_7c
+    iget-wide v8, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzg:J
+
+    cmp-long v1, v8, v6
+
+    if-nez v1, :cond_86
+
+    .line 8
+    invoke-direct {p0, p1}, Lcom/google/android/gms/internal/ads/zzajl;->zze(Lcom/google/android/gms/internal/ads/zzaap;)I
+
+    return v0
+
+    :cond_86
+    iget-boolean v1, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzd:Z
+
+    const-wide/16 v8, 0x0
+
+    if-nez v1, :cond_da
+
+    invoke-interface {p1}, Lcom/google/android/gms/internal/ads/zzaap;->zzd()J
+
+    move-result-wide v10
+
+    .line 9
+    invoke-static {v3, v4, v10, v11}, Ljava/lang/Math;->min(JJ)J
+
+    move-result-wide v3
+
+    long-to-int v1, v3
+
+    invoke-interface {p1}, Lcom/google/android/gms/internal/ads/zzaap;->zzf()J
+
+    move-result-wide v3
+
+    cmp-long v10, v3, v8
+
+    if-eqz v10, :cond_a0
+
+    iput-wide v8, p2, Lcom/google/android/gms/internal/ads/zzabk;->zza:J
+
+    return v5
+
+    :cond_a0
+    iget-object p2, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzb:Lcom/google/android/gms/internal/ads/zzfd;
+
+    .line 10
+    invoke-virtual {p2, v1}, Lcom/google/android/gms/internal/ads/zzfd;->zzC(I)V
+
+    .line 11
+    invoke-interface {p1}, Lcom/google/android/gms/internal/ads/zzaap;->zzj()V
+
+    iget-object p2, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzb:Lcom/google/android/gms/internal/ads/zzfd;
+
+    invoke-virtual {p2}, Lcom/google/android/gms/internal/ads/zzfd;->zzH()[B
+
+    move-result-object p2
+
+    check-cast p1, Lcom/google/android/gms/internal/ads/zzaae;
+
+    .line 12
+    invoke-virtual {p1, p2, v0, v1, v0}, Lcom/google/android/gms/internal/ads/zzaae;->zzm([BIIZ)Z
+
+    iget-object p1, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzb:Lcom/google/android/gms/internal/ads/zzfd;
+
+    invoke-virtual {p1}, Lcom/google/android/gms/internal/ads/zzfd;->zzc()I
+
+    move-result p2
+
+    invoke-virtual {p1}, Lcom/google/android/gms/internal/ads/zzfd;->zzd()I
+
+    move-result v1
+
+    :goto_bd
+    if-ge p2, v1, :cond_d5
+
+    invoke-virtual {p1}, Lcom/google/android/gms/internal/ads/zzfd;->zzH()[B
+
+    move-result-object v3
+
+    .line 13
+    aget-byte v3, v3, p2
+
+    if-eq v3, v2, :cond_c8
+
+    goto :goto_d2
+
+    .line 14
+    :cond_c8
+    invoke-static {p1, p2, p3}, Lcom/google/android/gms/internal/ads/zzajv;->zzb(Lcom/google/android/gms/internal/ads/zzfd;II)J
+
+    move-result-wide v3
+
+    cmp-long v8, v3, v6
+
+    if-eqz v8, :cond_d2
+
+    move-wide v6, v3
+
+    goto :goto_d5
+
+    :cond_d2
+    :goto_d2
+    add-int/lit8 p2, p2, 0x1
+
+    goto :goto_bd
+
+    :cond_d5
+    :goto_d5
+    iput-wide v6, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzf:J
+
+    iput-boolean v5, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzd:Z
+
+    return v0
+
+    :cond_da
+    iget-wide p2, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzf:J
+
+    cmp-long v1, p2, v6
+
+    if-nez v1, :cond_e4
+
+    .line 15
+    invoke-direct {p0, p1}, Lcom/google/android/gms/internal/ads/zzajl;->zze(Lcom/google/android/gms/internal/ads/zzaap;)I
+
+    return v0
+
+    :cond_e4
+    iget-object v1, p0, Lcom/google/android/gms/internal/ads/zzajl;->zza:Lcom/google/android/gms/internal/ads/zzfl;
+
+    .line 16
+    invoke-virtual {v1, p2, p3}, Lcom/google/android/gms/internal/ads/zzfl;->zzb(J)J
+
+    move-result-wide p2
+
+    iget-object v1, p0, Lcom/google/android/gms/internal/ads/zzajl;->zza:Lcom/google/android/gms/internal/ads/zzfl;
+
+    iget-wide v2, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzg:J
+
+    .line 17
+    invoke-virtual {v1, v2, v3}, Lcom/google/android/gms/internal/ads/zzfl;->zzb(J)J
+
+    move-result-wide v1
+
+    sub-long/2addr v1, p2
+
+    iput-wide v1, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzh:J
+
+    cmp-long p2, v1, v8
+
+    if-gez p2, :cond_113
+
+    new-instance p2, Ljava/lang/StringBuilder;
+
+    const-string p3, "Invalid duration: "
+
+    .line 18
+    invoke-direct {p2, p3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p2, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    const-string p3, ". Using TIME_UNSET instead."
+
+    invoke-virtual {p2, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    const-string p3, "TsDurationReader"
+
+    invoke-static {p3, p2}, Lcom/google/android/gms/internal/ads/zzer;->zze(Ljava/lang/String;Ljava/lang/String;)V
+
+    iput-wide v6, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzh:J
+
+    .line 19
+    :cond_113
+    invoke-direct {p0, p1}, Lcom/google/android/gms/internal/ads/zzajl;->zze(Lcom/google/android/gms/internal/ads/zzaap;)I
+
+    return v0
+.end method
+
+.method public final zzb()J
+    .registers 3
+
+    iget-wide v0, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzh:J
+
+    return-wide v0
+.end method
+
+.method public final zzc()Lcom/google/android/gms/internal/ads/zzfl;
+    .registers 2
+
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzajl;->zza:Lcom/google/android/gms/internal/ads/zzfl;
+
+    return-object v0
+.end method
+
+.method public final zzd()Z
+    .registers 2
+
+    iget-boolean v0, p0, Lcom/google/android/gms/internal/ads/zzajl;->zzc:Z
+
+    return v0
+.end method

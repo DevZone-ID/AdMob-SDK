@@ -1,0 +1,4 @@
+###### Class com.google.android.gms.internal.ads.zzafk (com.google.android.gms.internal.ads.zzafk)
+.class public final synthetic Lcom/google/android/gms/internal/ads/zzafk;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-ads@@22.2.0"

@@ -1,0 +1,4 @@
+###### Class com.google.android.gms.internal.ads.zzfgy (com.google.android.gms.internal.ads.zzfgy)
+.class public final Lcom/google/android/gms/internal/ads/zzfgy;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-ads@@22.2.0"

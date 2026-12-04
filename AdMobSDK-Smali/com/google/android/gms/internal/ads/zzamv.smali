@@ -1,0 +1,4 @@
+###### Class com.google.android.gms.internal.ads.zzamv (com.google.android.gms.internal.ads.zzamv)
+.class public interface abstract Lcom/google/android/gms/internal/ads/zzamv;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-ads@@22.2.0"

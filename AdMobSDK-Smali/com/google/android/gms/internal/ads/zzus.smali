@@ -1,0 +1,4 @@
+###### Class com.google.android.gms.internal.ads.zzus (com.google.android.gms.internal.ads.zzus)
+.class public final synthetic Lcom/google/android/gms/internal/ads/zzus;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-ads-base@@22.2.0"

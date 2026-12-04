@@ -1,0 +1,39 @@
+###### Class com.google.android.gms.internal.ads.zzbrk (com.google.android.gms.internal.ads.zzbrk)
+.class public final Lcom/google/android/gms/internal/ads/zzbrk;
+.super Lcom/google/android/gms/internal/ads/zzbgd;
+.source "com.google.android.gms:play-services-ads-lite@@22.2.0"
+
+
+# instance fields
+.field private final zza:Lcom/google/android/gms/ads/nativead/NativeAd$OnNativeAdLoadedListener;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/gms/ads/nativead/NativeAd$OnNativeAdLoadedListener;)V
+    .registers 2
+
+    .line 1
+    invoke-direct {p0}, Lcom/google/android/gms/internal/ads/zzbgd;-><init>()V
+
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/zzbrk;->zza:Lcom/google/android/gms/ads/nativead/NativeAd$OnNativeAdLoadedListener;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final zze(Lcom/google/android/gms/internal/ads/zzbgn;)V
+    .registers 4
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzbrk;->zza:Lcom/google/android/gms/ads/nativead/NativeAd$OnNativeAdLoadedListener;
+
+    new-instance v1, Lcom/google/android/gms/internal/ads/zzbrd;
+
+    invoke-direct {v1, p1}, Lcom/google/android/gms/internal/ads/zzbrd;-><init>(Lcom/google/android/gms/internal/ads/zzbgn;)V
+
+    .line 2
+    invoke-interface {v0, v1}, Lcom/google/android/gms/ads/nativead/NativeAd$OnNativeAdLoadedListener;->onNativeAdLoaded(Lcom/google/android/gms/ads/nativead/NativeAd;)V
+
+    return-void
+.end method

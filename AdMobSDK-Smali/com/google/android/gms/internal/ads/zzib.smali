@@ -1,0 +1,9 @@
+###### Class com.google.android.gms.internal.ads.zzib (com.google.android.gms.internal.ads.zzib)
+.class public interface abstract Lcom/google/android/gms/internal/ads/zzib;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-ads@@22.2.0"
+
+
+# virtual methods
+.method public abstract zza(Z)V
+.end method

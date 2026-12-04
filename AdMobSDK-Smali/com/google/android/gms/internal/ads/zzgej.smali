@@ -1,0 +1,4 @@
+###### Class com.google.android.gms.internal.ads.zzgej (com.google.android.gms.internal.ads.zzgej)
+.class public final synthetic Lcom/google/android/gms/internal/ads/zzgej;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-ads-base@@22.2.0"

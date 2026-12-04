@@ -1,0 +1,7 @@
+###### Class com.google.android.gms.internal.ads.zzgvo (com.google.android.gms.internal.ads.zzgvo)
+.class public interface abstract Lcom/google/android/gms/internal/ads/zzgvo;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-ads@@22.2.0"
+
+# interfaces
+.implements Lcom/google/android/gms/internal/ads/zzgwb;

@@ -1,0 +1,4 @@
+###### Class com.google.android.gms.internal.ads.zzefx (com.google.android.gms.internal.ads.zzefx)
+.class public final synthetic Lcom/google/android/gms/internal/ads/zzefx;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-ads@@22.2.0"
